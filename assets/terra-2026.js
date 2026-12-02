@@ -77,7 +77,7 @@
     else { data.FormaDeCompra=form.elements.forma.options[form.elements.forma.selectedIndex].text; }
     const controller = new AbortController(); const timer=setTimeout(() => controller.abort(), 15000);
     try {
-      const response = await fetch('https://formsubmit.co/ajax/info@terracali.com.mx', {method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data),signal:controller.signal});
+      const response = await fetch('https://formsubmit.co/ajax/melissa@terracali.com.mx', {method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data),signal:controller.signal});
       if(!response.ok) throw new Error('http'); const result=await response.json();
       if(result.success !== true && result.success !== 'true') throw new Error('rejected');
       status.dataset.state='success'; status.textContent='Su consulta se envió correctamente. El equipo de Terra Cali le contactará por el medio indicado.';
