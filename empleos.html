@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Empleos: comisionistas de terrenos | Terra Cali</title><meta content="Únete al equipo comercial de Terra Cali en Mexicali. Buscamos comisionistas para vender terrenos: comisiones atractivas, horario flexible y acompañamiento comercial." name="description"/><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600;1,700;1,800&amp;display=swap" rel="stylesheet"/>
+<style>:root{--azul:#0852AF;--verde:#117372;--gris:#F4F7FC;--oscuro:#053880;--texto:#1a1a2e;--texto-claro:#5a6a8a}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}body{font-family:'Lato',sans-serif;color:var(--texto);background:#fff;line-height:1.6}a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}
+nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(8,82,175,.08);padding:0 5%}
+.nav-inner{display:flex;align-items:center;gap:1.5rem;min-height:100px;max-width:1200px;margin:0 auto}
+.nav-logo{flex-shrink:0;line-height:0}.nav-logo img{height:80px;width:auto;display:block;mix-blend-mode:multiply}
+.nav-links{display:flex;list-style:none;gap:1.3rem;flex:1;justify-content:center}
+.nav-links a{font-size:.82rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--texto);opacity:.7;transition:.2s}
+.nav-links a:hover,.nav-links a.active{opacity:1;color:var(--azul)}
+.nav-cta{flex-shrink:0;background:var(--verde);color:#fff!important;padding:.72rem 1.55rem;border-radius:8px;font-size:.92rem;font-weight:700;white-space:nowrap;transition:.2s}
+.nav-cta:hover{background:#0d5a59;transform:translateY(-1px)}
+.nav-hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;margin-left:auto;flex-shrink:0}
+.nav-hamburger span{display:block;width:22px;height:2px;background:var(--azul);border-radius:2px}
+.mobile-menu{display:none;flex-direction:column;background:#fff;padding:1rem 5%;border-bottom:1px solid #e8edf5;gap:.2rem;position:fixed;top:100px;left:0;right:0;z-index:998;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.mobile-menu a{padding:.6rem 0;font-weight:700;font-size:.9rem;border-bottom:1px solid #f0f4fb;color:var(--texto)}
+.mobile-menu a:last-child{border:none}.mobile-menu .m-cta{margin-top:.5rem;background:var(--verde);color:#fff;text-align:center;padding:.7rem;border-radius:8px}
+.mobile-menu.open{display:flex}
+@media(max-width:960px){.nav-links{display:none}.nav-cta{display:none}.nav-hamburger{display:flex}}
+.page-hero{padding:165px 5% 80px;background:linear-gradient(135deg,var(--oscuro) 0%,var(--azul) 100%);color:#fff;text-align:center}
+.page-hero .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;opacity:.7;margin-bottom:1rem}
+.page-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.5rem);line-height:1.2;margin-bottom:1.2rem}
+.page-hero h1 em{font-style:italic;color:rgba(255,255,255,.75)}.page-hero p{font-size:1.05rem;opacity:.85;max-width:640px;margin:0 auto 2rem}
+.hero-stats{display:flex;justify-content:center;gap:3rem;margin-top:2.5rem;flex-wrap:wrap}
+.hero-stat strong{display:block;font-size:2rem;font-weight:900;font-family:'Playfair Display',serif}
+.hero-stat span{font-size:.82rem;opacity:.7;letter-spacing:.08em;text-transform:uppercase}
+.inner{max-width:1100px;margin:0 auto}.section-label{font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--azul);margin-bottom:.75rem}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3.5vw,2.6rem);line-height:1.25;margin-bottom:1.2rem}
+.section-sub{font-size:1rem;color:var(--texto-claro);max-width:660px;line-height:1.7;margin-bottom:2rem}
+p.body-text{color:var(--texto-claro);line-height:1.8;margin-bottom:1rem}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
+@media(max-width:768px){.two-col{grid-template-columns:1fr;gap:2rem}}
+.attr-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1.5rem 0}
+.attr-item{padding:.9rem;background:var(--gris);border-radius:10px;text-align:center}
+.attr-item strong{display:block;font-size:1.1rem;color:var(--azul);font-weight:900}
+.attr-item span{font-size:.78rem;color:var(--texto-claro)}
+.features-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:1.5rem}
+@media(max-width:600px){.features-grid{grid-template-columns:1fr}}
+.feature{padding:1.4rem;background:var(--gris);border-radius:12px;border-left:4px solid var(--azul)}
+.feature h4{font-size:.93rem;font-weight:700;margin-bottom:.35rem}.feature p{font-size:.86rem;color:var(--texto-claro);line-height:1.6}
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem;margin-top:2.5rem}
+.team-card{padding:2.5rem;background:var(--gris);border-radius:16px;text-align:center}
+.team-avatar{width:90px;height:90px;border-radius:50%;background:var(--azul);display:flex;align-items:center;justify-content:center;margin:0 auto 1.2rem;font-size:2.2rem;color:#fff;font-weight:700}
+.team-card h3{font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:.3rem}
+.team-card .role{font-size:.78rem;font-weight:700;color:var(--azul);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.75rem;display:block}
+.team-card p{font-size:.88rem;color:var(--texto-claro);line-height:1.6}
+.timeline{position:relative;padding-left:2.5rem;border-left:3px solid var(--azul);margin-top:2rem}
+.timeline-item{position:relative;margin-bottom:2.5rem;padding-left:1rem}
+.timeline-item::before{content:'';position:absolute;left:-2.85rem;top:.4rem;width:14px;height:14px;border-radius:50%;background:var(--azul)}
+.timeline-item .year{font-size:.78rem;font-weight:700;color:var(--azul);letter-spacing:.1em}
+.timeline-item h4{font-size:1.05rem;font-weight:700;margin:.3rem 0 .4rem}.timeline-item p{font-size:.9rem;color:var(--texto-claro);line-height:1.6}
+.valores-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin-top:2rem}
+.valor{padding:2rem;border-radius:12px;background:#fff;border:1px solid rgba(8,82,175,.1);position:relative;overflow:hidden}
+.valor::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--azul)}
+.valor .num{font-family:'Playfair Display',serif;font-size:3rem;font-weight:700;color:rgba(8,82,175,.1);position:absolute;top:.8rem;right:1rem;line-height:1}
+.valor h4{font-size:1rem;font-weight:700;margin-bottom:.5rem}.valor p{font-size:.88rem;color:var(--texto-claro);line-height:1.6}
+.stat-row{display:flex;gap:2.5rem;flex-wrap:wrap;margin:2rem 0}
+.stat-item strong{display:block;font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:700;color:var(--azul)}
+.stat-item span{font-size:.85rem;color:var(--texto-claro)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:start;margin-top:3rem}
+@media(max-width:768px){.contact-grid{grid-template-columns:1fr}}
+.contact-item{display:flex;gap:1rem;margin-bottom:1.8rem;align-items:flex-start}
+.contact-icon{width:48px;height:48px;border-radius:12px;background:var(--azul);display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;color:#fff}
+.contact-item h4{font-size:.88rem;font-weight:700;margin-bottom:.3rem;text-transform:uppercase;letter-spacing:.05em;color:var(--azul)}
+.contact-item a,.contact-item p{font-size:.93rem;color:var(--texto-claro);line-height:1.5}
+.contact-item a:hover{color:var(--azul)}
+.contact-form-box{background:var(--gris);padding:2.5rem;border-radius:16px}
+.contact-form-box h3{font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:1.5rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:500px){.form-row{grid-template-columns:1fr}}
+.form-group{margin-bottom:1.2rem}.form-group label{display:block;font-size:.83rem;font-weight:700;margin-bottom:.4rem;color:var(--texto)}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:.8rem 1rem;border:1.5px solid #dde4f0;border-radius:8px;font-family:'Lato',sans-serif;font-size:.93rem;background:#fff;transition:.2s;color:var(--texto)}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{outline:none;border-color:var(--azul)}
+.form-group textarea{height:120px;resize:vertical}
+.btn-submit{width:100%;padding:1rem;background:var(--azul);color:#fff;border:none;border-radius:8px;font-size:1rem;font-weight:700;cursor:pointer;transition:.2s}
+.btn-submit:hover{background:var(--oscuro)}
+.cta-section{background:linear-gradient(135deg,var(--oscuro),var(--azul));padding:80px 5%;text-align:center;color:#fff}
+.cta-section h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:1rem}
+.cta-section p{font-size:1.05rem;opacity:.85;max-width:520px;margin:0 auto 2rem}
+.cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn-wa{background:#25D366;color:#fff;padding:.85rem 2rem;border-radius:40px;font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;gap:.5rem;transition:.2s}
+.btn-wa:hover{background:#1da854;transform:translateY(-2px)}
+.btn-outline{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.35);padding:.85rem 2rem;border-radius:40px;font-weight:700;font-size:.95rem;transition:.2s}
+.btn-outline:hover{background:rgba(255,255,255,.22)}
+.quick-contact{display:flex;flex-direction:column;gap:1rem;margin-top:1.5rem}
+.quick-btn{display:flex;align-items:center;gap:.75rem;padding:1rem 1.5rem;border-radius:12px;font-weight:700;font-size:.93rem;transition:.2s}
+.quick-btn.wa{background:#25D366;color:#fff}.quick-btn.wa:hover{background:#1da854;transform:translateY(-2px)}
+.quick-btn.fb{background:#1877F2;color:#fff}.quick-btn.fb:hover{background:#0d5fcb}
+.quick-btn.ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff}
+.quick-btn.ig:hover{opacity:.9;transform:translateY(-2px)}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;margin-top:3rem}
+.blog-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 24px rgba(8,82,175,.07);border:1px solid rgba(8,82,175,.06);transition:.3s}
+.blog-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(8,82,175,.13)}
+.blog-img{height:180px;display:flex;align-items:center;justify-content:center;font-size:3rem}
+.blog-card-body{padding:1.8rem}
+.blog-tag{display:inline-block;padding:.25rem .7rem;border-radius:20px;font-size:.72rem;font-weight:700;background:rgba(8,82,175,.1);color:var(--azul);margin-bottom:.75rem}
+.blog-card h3{font-family:'Playfair Display',serif;font-size:1.1rem;line-height:1.35;margin-bottom:.6rem}
+.blog-card p{font-size:.86rem;color:var(--texto-claro);line-height:1.6}
+.blog-meta{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-size:.75rem;color:var(--texto-claro)}
+.blog-read{color:var(--azul);font-weight:700;font-size:.8rem}
+.success-msg{display:none;background:#d4edda;color:#155724;padding:1rem;border-radius:8px;text-align:center;margin-top:1rem;font-weight:700}
+footer{background:var(--oscuro);color:rgba(255,255,255,.7);padding:60px 5% 30px}
+.footer-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.footer-logo img{height:60px;width:auto;margin-bottom:1rem;mix-blend-mode:luminosity;opacity:.9}
+.footer-brand p{font-size:.88rem;line-height:1.7;max-width:280px}
+.footer-col h4{color:#fff;font-size:.85rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:1rem}
+.footer-col ul{list-style:none}.footer-col li{margin-bottom:.5rem}
+.footer-col a{font-size:.88rem;color:rgba(255,255,255,.6);transition:.2s}.footer-col a:hover{color:#fff}
+.footer-social{display:flex;gap:.75rem;margin-top:1.2rem}
+.social-btn{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;color:#fff;transition:.2s}
+.social-btn:hover{background:var(--azul)}
+.footer-bottom{max-width:1100px;margin:0 auto;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;font-size:.8rem}
+.footer-tagline{color:rgba(255,255,255,.4);font-style:italic}
+@media(max-width:768px){.footer-inner{grid-template-columns:1fr;gap:2rem}.footer-bottom{flex-direction:column;text-align:center}}
+@media(max-width:480px){.page-hero{padding:130px 4% 60px}.hero-stats{gap:1.5rem}}</style><!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1013558301060333');
+fbq('track','PageView');
+document.addEventListener('DOMContentLoaded',function(){
+  document.querySelectorAll('a[href*="wa.me"],a[href^="tel:"],a[href^="mailto:"]').forEach(function(a){
+    a.addEventListener('click',function(){if(window.fbq)fbq('track','Contact');});
+  });
+});
+</script>
+<noscript><img height="1" loading="lazy" src="https://www.facebook.com/tr?id=1013558301060333&amp;ev=PageView&amp;noscript=1" style="display:none" width="1"/></noscript>
+<!-- End Meta Pixel -->
+<link href="assets/terra-2026.css?v=20261202-campana" rel="stylesheet"/><link href="favicon.png" rel="icon"/><style>.jb-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.jb-card{background:#fff;border-radius:24px;padding:30px;box-shadow:0 12px 30px #0b2d6314}.jb-card h3{font-family:Poppins,sans-serif;font-style:italic;font-weight:800;font-size:24px;margin:10px 0 14px;color:var(--cp-navy)}.jb-card .cp-ico{width:44px;height:44px;color:var(--cp-royal)}.jb-card ul{margin:0;padding-left:20px;color:#33507a;line-height:1.75}.jb-perks{list-style:none;padding:0;margin:0 0 34px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:#fff;border-radius:24px;box-shadow:0 12px 30px #0b2d6314}.jb-perks li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:26px 18px;font-family:Poppins,sans-serif;font-weight:700;font-size:18px;color:var(--cp-navy);border-left:1px solid #d4e3f1}.jb-perks li:first-child{border-left:0}.jb-perks .cp-ico{width:52px;height:52px;color:var(--cp-navy)}.jb-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:p;list-style:none;padding:0;margin:0}.jb-steps li{background:#fff;border-radius:22px;padding:22px;box-shadow:0 10px 24px #0b2d6312;color:#33507a;font-size:15px}.jb-steps li:before{counter-increment:p;content:counter(p);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--cp-royal);color:#fff;font-weight:800;font-style:italic;font-size:20px;margin-bottom:12px}.jb-steps b{display:block;color:var(--cp-navy);font-size:17px;margin-bottom:4px}.jb-form{display:grid;gap:14px}.jb-form label{display:grid;gap:6px;font-weight:600;color:var(--cp-navy);font-size:14px}.jb-apply>*,.jb-row>*{min-width:0}.jb-form input,.jb-form select,.jb-form textarea{width:100%;border:1.5px solid #c9dbee;border-radius:14px;padding:12px 14px;font-size:15px;color:var(--cp-navy);background:#fff}.jb-form input:focus,.jb-form select:focus,.jb-form textarea:focus{outline:3px solid #9fd3f9;border-color:var(--cp-royal)}.jb-form .tc-button{justify-self:start}.jb-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.jb-apply{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start}.jb-apply h2{margin:0 0 12px!important}.jb-apply>div>p{color:#33507a;font-size:16px}.jb-or{font-size:14px;color:#4b6587;margin:16px 0 10px}@media(max-width:860px){.jb-grid,.jb-apply,.jb-row{grid-template-columns:1fr}.jb-perks{grid-template-columns:1fr}.jb-perks li{border-left:0;border-top:1px solid #d4e3f1}.jb-perks li:first-child{border-top:0}.jb-steps{grid-template-columns:1fr 1fr}}@media(max-width:480px){.jb-steps{grid-template-columns:1fr}}</style></head><body><a class="tc-skip" href="#contenido">Saltar al contenido</a><nav aria-label="Navegación principal" class="tc-nav"><a aria-label="Terra Cali — Inicio" class="tc-logo" href="index.html"><img alt="Terra Cali. Donde tu historia comienza" height="88" src="assets/img/f149514250.jpg" width="126"/></a><ul class="tc-links"><li><a href="residencial.html">Terrenos</a></li><li><a href="comercial.html">Comercial</a></li><li><a href="vender.html">Venda su casa</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="empleos.html">Empleos</a></li><li><a href="contacto.html">Contacto</a></li></ul><a class="tc-button tc-nav-contact" href="https://wa.me/526646120031">WhatsApp ↗</a><button aria-controls="mob" aria-expanded="false" aria-label="Abrir menú" class="tc-menu">☰</button></nav><div class="mobile-menu tc-mobile" id="mob"><a href="index.html">Inicio</a><a href="residencial.html">Terrenos</a><a href="islas-agrarias.html">Islas Agrarias</a><a href="san-bernardino.html">San Bernardino</a><a href="comercial.html">Comercial</a><a href="vender.html">Venda su casa</a><a href="nosotros.html">Nosotros</a><a href="empleos.html">Empleos</a><a href="contacto.html">Contacto</a><a href="blog.html">Blog</a></div>
+<div class="page-hero" id="contenido">
+<div class="eyebrow">Empleos · Mexicali, B.C.</div>
+<h1>¡Únete a nuestro <em><span class="tc-hl">equipo comercial</span></em>!</h1>
+<p>Buscamos comisionistas para vender terrenos en Mexicali. Gana comisiones atractivas por cada venta, con horario flexible y el respaldo de Terra Cali.</p>
+<div style="margin-top:2rem"><a class="cp-word cp-word-green" href="https://wa.me/526646120031?text=ASESOR" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 0 1 12 3.8zm5.3 12.3c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg><span><small>Escríbenos con la palabra</small><b>ASESOR</b></span></a></div>
+</div>
+<section class="tc-section"><div class="tc-container">
+<ul class="jb-perks"><li><svg class="cp-ico" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="12" cy="21" rx="8" ry="3"/><path d="M4 21v3.5c0 1.7 3.6 3 8 3s8-1.3 8-3V21"/><ellipse cx="20" cy="8" rx="8" ry="3"/><path d="M12 8v4c0 1.7 3.6 3 8 3s8-1.3 8-3V8M28 12v4c0 1.6-3 2.8-7 3"/></svg>Excelente esquema de comisiones</li><li><svg class="cp-ico" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="22" height="19" rx="3"/><path d="M3 12h22M9 3v5M19 3v5M8 17h3M13 17h3M8 21h3"/><circle cx="24" cy="23" r="6" fill="#fff"/><path d="M24 20v3.4l2 1.6"/></svg>Flexibilidad de horarios</li><li><svg class="cp-ico" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="9" r="4"/><circle cx="7" cy="12" r="3"/><circle cx="25" cy="12" r="3"/><path d="M9 27v-3a7 7 0 0 1 14 0v3M2 25v-1.5A5 5 0 0 1 7 18.5M30 25v-1.5a5 5 0 0 0-5-5"/></svg>Acompañamiento comercial</li></ul>
+<p class="tc-eyebrow">LA VACANTE</p>
+<h2>Asesor comisionista de terrenos</h2>
+<div class="jb-grid">
+<div class="jb-card"><svg class="cp-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 10h18l4 14H3z"/><path d="M16 10v14" stroke-dasharray="2.2 2.6"/></svg><h3>Qué vas a hacer</h3><ul><li>Atender a personas interesadas y darles seguimiento por WhatsApp.</li><li>Mostrar los terrenos y el plano autorizado en visitas.</li><li>Explicar los planes de pago y acompañar al cliente hasta la firma.</li><li>Promover nuestros desarrollos entre tus contactos y en redes.</li></ul></div>
+<div class="jb-card"><svg class="cp-ico" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="13" width="22" height="15" rx="2"/><path d="M3 9h26v4H3zM16 9v19M16 9c-2-5-8-5-7-1s7 1 7 1zm0 0c2-5 8-5 7-1s-7 1-7 1z"/></svg><h3>Lo que te damos</h3><ul><li>Comisión por cada venta que cierres.</li><li>Material de publicidad listo para compartir: imágenes y videos.</li><li>Capacitación en nuestros desarrollos, planes de pago y trámites.</li><li>Acompañamiento del equipo comercial en cada venta.</li><li>Tú decides tus horarios.</li></ul></div>
+<div class="jb-card"><svg class="cp-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29s9-8.4 9-15a9 9 0 0 0-18 0c0 6.6 9 15 9 15z"/><circle cx="16" cy="14" r="3.2"/></svg><h3>Qué vas a vender</h3><ul><li><b>San Bernardino:</b> terrenos junto al corredor industrial, desde $10,000 de enganche.</li><li><b>San Patricio:</b> terrenos de 160 m² con financiamiento directo.</li><li><b>Ampliación Islas Agrarias:</b> terrenos de contado o con Infonavit.</li></ul></div>
+<div class="jb-card"><svg class="cp-ico" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="9" r="4"/><circle cx="7" cy="12" r="3"/><circle cx="25" cy="12" r="3"/><path d="M9 27v-3a7 7 0 0 1 14 0v3M2 25v-1.5A5 5 0 0 1 7 18.5M30 25v-1.5a5 5 0 0 0-5-5"/></svg><h3>A quién buscamos</h3><ul><li>Mayor de edad, con celular y WhatsApp.</li><li>Te gusta vender y tratar con la gente.</li><li>Conoces Mexicali.</li><li>Experiencia en bienes raíces o ventas: deseable, no indispensable.</li></ul></div>
+</div>
+<p style="font-size:14px;color:#4b6587;margin-top:20px">Trabajo por comisión, mediante contrato de prestación de servicios. El esquema de comisiones se explica en la entrevista.</p>
+</div></section>
+<section class="tc-section tc-soft"><div class="tc-container">
+<p class="tc-eyebrow">ASÍ DE FÁCIL</p><h2>Cómo empezar</h2>
+<ol class="jb-steps"><li><b>Escríbenos</b>Mándanos un WhatsApp con la palabra ASESOR o llena el formulario.</li><li><b>Entrevista</b>Platicamos contigo y te explicamos el esquema de comisiones.</li><li><b>Capacitación</b>Conoces los terrenos, los planes de pago y los trámites.</li><li><b>A vender</b>Recibes tu material y empiezas a generar comisiones.</li></ol>
+</div></section>
+<section class="tc-section" id="postulate"><div class="tc-container jb-apply">
+<div><p class="tc-eyebrow">POSTÚLATE</p><h2>Queremos conocerte</h2><p>Déjanos tus datos y te contactamos por WhatsApp para agendar una entrevista.</p><p class="jb-or">¿Prefieres escribirnos directo?</p><a class="cp-word cp-word-green" href="https://wa.me/526646120031?text=ASESOR" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 0 1 12 3.8zm5.3 12.3c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg><span><small>Escríbenos con la palabra</small><b>ASESOR</b></span></a></div>
+<form class="jb-card jb-form" id="jobForm" novalidate>
+<label>Nombre completo<input name="nombre" autocomplete="name" required/></label>
+<div class="jb-row"><label>WhatsApp<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" required/></label><label>Colonia o zona donde vives<input name="zona"/></label></div>
+<label>¿Tienes experiencia en ventas?<select name="experiencia"><option>Sí, en bienes raíces</option><option>Sí, en otro tipo de ventas</option><option>No, pero quiero aprender</option></select></label>
+<label>Cuéntanos un poco de ti (opcional)<textarea name="mensaje" rows="3"></textarea></label>
+<button class="tc-button" type="submit">Enviar mi solicitud →</button>
+<p class="tc-form-status" id="jobStatus" role="status" aria-live="polite"></p>
+</form>
+</div></section>
+<script>(function(){var f=document.getElementById('jobForm'),st=document.getElementById('jobStatus');f.addEventListener('submit',async function(e){e.preventDefault();if(!f.reportValidity())return;var b=f.querySelector('[type=submit]');b.disabled=true;var l=b.textContent;b.textContent='Enviando…';var d=new FormData(f);var data={_subject:'Solicitud de empleo — Comisionista Terra Cali',_template:'table',_captcha:'false',Nombre:d.get('nombre'),WhatsApp:d.get('telefono'),Zona:d.get('zona')||'',Experiencia:d.get('experiencia'),Mensaje:d.get('mensaje')||''};try{var r=await fetch('https://formsubmit.co/ajax/info@terracali.com.mx',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});var j=await r.json();if(!r.ok||(j.success!==true&&j.success!=='true'))throw 0;st.dataset.state='success';st.textContent='¡Gracias! Recibimos tu solicitud y te contactaremos por WhatsApp.';f.reset();if(window.fbq)fbq('track','Lead');}catch(err){st.dataset.state='error';st.innerHTML='No pudimos confirmar el envío. Tus datos siguen en el formulario. Intenta de nuevo o <a href="https://wa.me/526646120031?text=ASESOR">escríbenos por WhatsApp</a>.';}finally{b.disabled=false;b.textContent=l;}});})();</script>
+<footer class="tc-footer"><div class="tc-container tc-footer-grid"><div><img alt="Terra Cali" height="105" loading="lazy" src="assets/img/f149514250.jpg" width="150"/><p>Terrenos en Mexicali.<br/>Donde tu historia comienza.</p></div><div><h3>Encuentre su opción</h3><a href="residencial.html#san-patricio">San Patricio</a><a href="islas-agrarias.html">Islas Agrarias</a><a href="san-bernardino.html">San Bernardino</a><a href="comercial.html">Comercial e industrial</a></div><div><h3>Terra Cali</h3><a href="vender.html">Venda su casa</a><a href="nosotros.html">Nosotros</a><a href="empleos.html">Empleos</a><a href="blog.html">Blog</a><a href="privacidad.html">Aviso de privacidad</a></div><div><h3>Hablemos</h3><a href="https://wa.me/526646120031">WhatsApp: 664 612 0031</a><a href="mailto:info@terracali.com.mx">info@terracali.com.mx</a><a href="https://www.instagram.com/terra_cali/" rel="noopener noreferrer" target="_blank">Instagram ↗</a><a href="https://www.facebook.com/profile.php?id=61590366660244" rel="noopener noreferrer" target="_blank">Facebook ↗</a></div></div><div class="tc-container tc-footer-bottom">© 2026 Terra Cali · Mexicali, Baja California</div></footer><script defer="" src="assets/terra-2026.js?v=20261202-campana"></script></body></html>
